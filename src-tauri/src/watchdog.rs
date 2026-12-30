@@ -19,7 +19,7 @@ pub fn spawn_obs_watchdog(
         return;
     }
 
-    tokio::spawn(async move {
+    tauri::async_runtime::spawn(async move {
         loop {
             if shutting_down.load(Ordering::SeqCst) {
                 break;
