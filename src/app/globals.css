@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Team-3 Figma: Deep Dark Canvas (Blue scale) */
+  --color-canvas: #0f0022;
+  --color-canvas-deep: #0b0018;
+  --color-canvas-darker: #080013;
+  --color-canvas-void: #06000e;
+
+  /* Team-3 Figma: Muted Purple Surfaces */
+  --color-surface: #18002c;
+  --color-surface-elevated: #1f0039;
+  --color-surface-hover: #28004a;
+  --color-surface-muted: #33005f;
+  --color-border-subtle: #380068;
+  --color-border-bright: #603386;
+
+  /* Team-3 Figma: Vibrant Neon Purple Accents */
+  --color-accent: #8800ff;
+  --color-accent-hover: #7c00e8;
+  --color-accent-pressed: #6100b5;
+  --color-accent-glow: #a033ff;
+  --color-accent-light: #af54ff;
+  --color-accent-soft: #c88aff;
+
+  /* Team-3 Figma: Text Scale (White scale) */
+  --color-text-primary: #f8f4ff;
+  --color-text-secondary: #d4c7e8;
+  --color-text-muted: #a59bb5;
+  --color-text-dim: #80788c;
+}
+
+html,
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  user-select: none;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-inter), sans-serif;
+}

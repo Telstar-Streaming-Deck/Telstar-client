@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+out/
+next-env.d.ts
+
+# Tauri / Rust build artifacts
+src-tauri/target/
+
+# Local environment & OS files
+.env*
+.DS_Store
+Thumbs.db

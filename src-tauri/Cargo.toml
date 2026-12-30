@@ -1,0 +1,26 @@
+[package]
+name = "telstar-client"
+version = "0.1.0"
+description = "Telstar lightweight OBS desktop bridge"
+authors = ["Telstar Team"]
+edition = "2021"
+
+[lib]
+name = "telstar_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-dialog = "2"
+obws = "0.14"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sysinfo = "0.33"
+rand = "0.8"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.55"
